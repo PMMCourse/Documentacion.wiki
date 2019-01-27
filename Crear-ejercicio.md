@@ -46,4 +46,16 @@
 ![](https://github.com/PMMCourse/Documentacion/blob/master/Paso11.png)
 
 
-## Volvemos a GitHub a la página del ejercicio.
+## Volvemos a GitHub a la página del ejercicio y pulsamos sobre Pull Request
+
+![](https://github.com/PMMCourse/Documentacion/blob/master/Paso12.png)
+
+
+## Tomamos la rama que hemos subido del ejercicio que queremos resolver y pulsamos sobre PullRequest
+
+![](https://github.com/PMMCourse/Documentacion/blob/master/Paso13.png)
+
+## Añadimos un comentario y después volvemos a pulsar sobre PullRequest.
+
+![](https://github.com/PMMCourse/Documentacion/blob/master/Paso14.png)
+
